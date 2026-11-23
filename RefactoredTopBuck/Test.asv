@@ -1,0 +1,10 @@
+
+%% CB
+load x_CB_CV.mat
+Xinitial = max(min(1e-6,x_CB_CV),1);
+addpath('RefactoredTopBuck');
+TopBuckMainRefactored('mgcg','pod','CB','BCV',Xinitial,'重建');
+
+%% MBB4
+Xinitial = 1.*ones(36*36*48,1);
+
